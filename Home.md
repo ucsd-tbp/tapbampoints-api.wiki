@@ -1,1 +1,1 @@
-Welcome to the tapbampoints-api wiki!
+Check out the sidebar for the documentation.
