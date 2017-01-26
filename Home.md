@@ -1,1 +1,1 @@
-Check out the sidebar for the documentation.
+Welcome to the TBPoints API! Check out the sidebar for the documentation.
