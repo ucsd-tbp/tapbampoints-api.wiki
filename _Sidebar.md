@@ -1,7 +1,7 @@
 ### Introduction
 
-Overview
 Project Structure
+[Authentication](Authentication)
 
 ### API Documentation
 
