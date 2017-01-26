@@ -1,9 +1,8 @@
 ### Introduction
 
-Project Structure
-
-[Authentication](Authentication)
+* Project Structure
+* [Authentication](Authentication)
 
 ### API Documentation
 
-[Events](Events)
+* [Events](Events)
